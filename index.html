@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шаурмишка ТаниВани (TANIVANI) — шаурма на гриле, фри и кофе с собой</title>
+  <meta name="description" content="Шаурмишка ТаниВани в Томске — шаурма и шаверма на гриле, картофель фри, кофе и чай с собой. 3 филиала. Предзаказ по телефону 8 901 610 0386.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#3D2418">
+  <!-- TODO: после публикации указать домен в canonical, og:url, og:image и JSON-LD -->
+  <!-- <link rel="canonical" href="https://example.com/"> -->
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="apple-touch-icon" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;700&family=Oswald:wght@600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" as="image" href="assets/shawarma.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <!-- <meta property="og:url" content="https://example.com/"> -->
+  <meta property="og:title" content="Шаурмишка ТаниВани (TANIVANI) — с нами вкусно!">
+  <meta property="og:description" content="Шаурма на гриле, картофель фри, кофе и чай с собой в Томске. Средний чек 250–500 ₽. Предзаказ: 8 901 610 0386.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Шаурмишка ТаниВани — с нами вкусно! Шаурма на гриле, фри, кофе. Телефон 8 901 610 0386">
+  <meta property="og:site_name" content="Шаурмишка ТаниВани">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Шаурмишка ТаниВани (TANIVANI) — с нами вкусно!">
+  <meta name="twitter:description" content="Шаурма на гриле, картофель фри, кофе и чай с собой в Томске. Средний чек 250–500 ₽. Предзаказ: 8 901 610 0386.">
+  <meta name="twitter:image" content="assets/og-image.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Restaurant", "FastFoodRestaurant"],
+    "name": "Шаурмишка ТаниВани",
+    "alternateName": "TANIVANI",
+    "description": "Точка быстрого питания в Томске: шаурма и шаверма на гриле, картофель фри, кофе и чай с собой. Навынос, предзаказ, самовывоз.",
+    "telephone": "+79016100386",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Томск",
+      "addressRegion": "Томская область",
+      "addressCountry": "RU"
+    },
+    "areaServed": {"@type": "City", "name": "Томск"},
+    "sameAs": ["https://vk.com/tanivani"],
+    "department": [
+      {
+        "@type": "Restaurant",
+        "name": "Шаурмишка ТаниВани — филиал 1",
+        "telephone": "+79016100386",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Томск",
+          "streetAddress": "пос. Зональная Станция, ул. 40 лет Победы, 3д",
+          "addressCountry": "RU"
+        },
+        "openingHours": "Mo-Su 11:00-21:00"
+      },
+      {
+        "@type": "Restaurant",
+        "name": "Шаурмишка ТаниВани — филиал 2",
+        "telephone": "+79016100386",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Томск",
+          "streetAddress": "ул. Красноармейская, 152",
+          "addressCountry": "RU"
+        },
+        "openingHours": "Mo-Su 11:00-20:00"
+      },
+      {
+        "@type": "Restaurant",
+        "name": "Шаурмишка ТаниВани — филиал 3",
+        "description": "Откроется в марте.",
+        "telephone": "+79016100386",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Томск",
+          "streetAddress": "ул. Тихая, 107",
+          "addressCountry": "RU"
+        }
+      }
+    ],
+    "priceRange": "250–500 ₽",
+    "currenciesAccepted": "RUB",
+    "servesCuisine": ["Шаурма", "Шаверма", "Фастфуд"],
+    "logo": "assets/logo.jpg",
+    "image": ["assets/og-image.jpg", "assets/shawarma.jpg", "assets/facade.jpg"],
+    "slogan": "С нами вкусно!",
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "Меню Шаурмишка ТаниВани",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Домашняя",
+          "hasMenuItem": [
+            {"@type": "MenuItem", "name": "Шаурмище", "offers": {"@type": "Offer", "price": "350", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурма", "offers": {"@type": "Offer", "price": "270", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурмишка", "offers": {"@type": "Offer", "price": "230", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Али детишки", "offers": {"@type": "Offer", "price": "130", "priceCurrency": "RUB"}}
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Острая",
+          "hasMenuItem": [
+            {"@type": "MenuItem", "name": "Шаурмище", "offers": {"@type": "Offer", "price": "360", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурма", "offers": {"@type": "Offer", "price": "280", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурмишка", "offers": {"@type": "Offer", "price": "240", "priceCurrency": "RUB"}}
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Грибная",
+          "hasMenuItem": [
+            {"@type": "MenuItem", "name": "Шаурмище", "offers": {"@type": "Offer", "price": "440", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурма", "offers": {"@type": "Offer", "price": "370", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурмишка", "offers": {"@type": "Offer", "price": "310", "priceCurrency": "RUB"}}
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Гранатовая",
+          "hasMenuItem": [
+            {"@type": "MenuItem", "name": "Шаурмище", "offers": {"@type": "Offer", "price": "390", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурма", "offers": {"@type": "Offer", "price": "330", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурмишка", "offers": {"@type": "Offer", "price": "250", "priceCurrency": "RUB"}}
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Цезарь",
+          "hasMenuItem": [
+            {"@type": "MenuItem", "name": "Шаурмище", "offers": {"@type": "Offer", "price": "390", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурма", "offers": {"@type": "Offer", "price": "330", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Шаурмишка", "offers": {"@type": "Offer", "price": "250", "priceCurrency": "RUB"}}
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Добавки",
+          "hasMenuItem": [
+            {"@type": "MenuItem", "name": "Мясо", "offers": {"@type": "Offer", "price": "60", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Сыр", "offers": {"@type": "Offer", "price": "60", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Капуста", "offers": {"@type": "Offer", "price": "40", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Огурцы", "offers": {"@type": "Offer", "price": "30", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Помидоры", "offers": {"@type": "Offer", "price": "30", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Халапеньо", "offers": {"@type": "Offer", "price": "30", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Грибы", "offers": {"@type": "Offer", "price": "40", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Картофель фри", "offers": {"@type": "Offer", "price": "50", "priceCurrency": "RUB"}}
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Прочее",
+          "hasMenuItem": [
+            {"@type": "MenuItem", "name": "Картофель фри", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Картошка с мясом", "offers": {"@type": "Offer", "price": "170", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Американо", "offers": {"@type": "Offer", "price": "100", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Капучино", "offers": {"@type": "Offer", "price": "180", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Латте", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "RUB"}},
+            {"@type": "MenuItem", "name": "Чай", "offers": {"@type": "Offer", "price": "50", "priceCurrency": "RUB"}}
+          ]
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Шаурмишка ТаниВани — на главную">
+        <img class="brand-logo" src="assets/logo-sm.jpg" alt="Логотип Шаурмишка ТаниВани: повар с половником и надпись «С нами вкусно!»" width="76" height="56">
+        <span class="brand-name">Шаурмишка<br><span>ТаниВани</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#menu">Меню</a>
+        <a href="#grill">Гриль</a>
+        <a href="#why">Почему мы</a>
+        <a href="#branches">Филиалы</a>
+        <a href="#preorder">Предзаказ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+79016100386">8 901 610 0386</a>
+        <a class="btn btn-primary header-cta" href="#preorder">Предзаказ</a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Быстрое питание · Навынос · Предзаказ</p>
+          <h1 id="hero-title">Шаурмишка <span class="hl">ТаниВани</span></h1>
+          <p class="hero-slogan">С нами вкусно!</p>
+          <p class="hero-lead">Шаурма и шаверма на гриле, картофель фри и кофе с собой. Готовим быстро — забирайте с собой или заказывайте заранее.</p>
+
+          <div class="hero-badge badge">250–500 ₽ средний чек</div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#preorder">Предзаказ</a>
+            <a class="btn btn-outline" href="tel:+79016100386">Позвонить</a>
+            <a class="btn btn-dark" href="#menu">Меню</a>
+          </div>
+
+          <ul class="hero-facts" aria-label="Кратко о нас">
+            <li>до 3 мест</li>
+            <li>3 филиала</li>
+            <li>на гриле</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <figure class="photo-frame photo-frame--hero">
+            <img src="assets/shawarma.jpg" alt="Аппетитная шаурма с мясом, овощами и соусом" width="1200" height="800" fetchpriority="high" decoding="async">
+            <figcaption class="photo-tag">Шаурма на гриле</figcaption>
+          </figure>
+          <p class="stamp stamp--hero" aria-hidden="true">С нами вкусно!</p>
+          <p class="sticker sticker--yellow" aria-hidden="true">Готовим на гриле</p>
+          <p class="hero-outline" aria-hidden="true">TANIVANI</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">01</p>
+          <h2 id="menu-title">Меню</h2>
+          <p class="section-note">цены за порцию</p>
+        </div>
+
+        <div class="menu-board reveal">
+          <div class="tabs" role="tablist" aria-label="Категории шаурмы">
+            <button class="tab is-active" type="button" role="tab" id="tab-dom" aria-selected="true" aria-controls="panel-dom" tabindex="0">Домашняя</button>
+            <button class="tab" type="button" role="tab" id="tab-hot" aria-selected="false" aria-controls="panel-hot" tabindex="-1">Острая</button>
+            <button class="tab" type="button" role="tab" id="tab-mush" aria-selected="false" aria-controls="panel-mush" tabindex="-1">Грибная</button>
+            <button class="tab" type="button" role="tab" id="tab-garnet" aria-selected="false" aria-controls="panel-garnet" tabindex="-1">Гранатовая</button>
+            <button class="tab" type="button" role="tab" id="tab-caesar" aria-selected="false" aria-controls="panel-caesar" tabindex="-1">Цезарь</button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel" role="tabpanel" id="panel-dom" aria-labelledby="tab-dom" tabindex="0">
+              <h3 class="board-title">Домашняя</h3>
+              <ul class="price-list">
+                <li><span class="price-name">Шаурмище</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">350 ₽</span></li>
+                <li><span class="price-name">Шаурма</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">270 ₽</span></li>
+                <li><span class="price-name">Шаурмишка</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">230 ₽</span></li>
+                <li><span class="price-name">Али детишки</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">130 ₽</span></li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-hot" aria-labelledby="tab-hot" tabindex="0" hidden>
+              <h3 class="board-title">Острая <span class="hot-mark">остро</span></h3>
+              <ul class="price-list">
+                <li><span class="price-name">Шаурмище</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">360 ₽</span></li>
+                <li><span class="price-name">Шаурма</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">280 ₽</span></li>
+                <li><span class="price-name">Шаурмишка</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">240 ₽</span></li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-mush" aria-labelledby="tab-mush" tabindex="0" hidden>
+              <h3 class="board-title">Грибная</h3>
+              <ul class="price-list">
+                <li><span class="price-name">Шаурмище</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">440 ₽</span></li>
+                <li><span class="price-name">Шаурма</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">370 ₽</span></li>
+                <li><span class="price-name">Шаурмишка</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">310 ₽</span></li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-garnet" aria-labelledby="tab-garnet" tabindex="0" hidden>
+              <h3 class="board-title">Гранатовая</h3>
+              <ul class="price-list">
+                <li><span class="price-name">Шаурмище</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">390 ₽</span></li>
+                <li><span class="price-name">Шаурма</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">330 ₽</span></li>
+                <li><span class="price-name">Шаурмишка</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">250 ₽</span></li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-caesar" aria-labelledby="tab-caesar" tabindex="0" hidden>
+              <h3 class="board-title">Цезарь</h3>
+              <ul class="price-list">
+                <li><span class="price-name">Шаурмище</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">390 ₽</span></li>
+                <li><span class="price-name">Шаурма</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">330 ₽</span></li>
+                <li><span class="price-name">Шаурмишка</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">250 ₽</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--addons" id="addons" aria-labelledby="addons-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">02</p>
+          <h2 id="addons-title">Добавки и напитки</h2>
+          <p class="section-note">соберите свой заказ</p>
+        </div>
+
+        <div class="addons-grid">
+          <article class="card addons-card reveal">
+            <h3 class="card-title">Добавки</h3>
+            <ul class="price-list price-list--light">
+              <li><span class="price-name">Мясо</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">60 ₽</span></li>
+              <li><span class="price-name">Сыр</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">60 ₽</span></li>
+              <li><span class="price-name">Капуста</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">40 ₽</span></li>
+              <li><span class="price-name">Огурцы</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">30 ₽</span></li>
+              <li><span class="price-name">Помидоры</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">30 ₽</span></li>
+              <li><span class="price-name">Халапеньо</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">30 ₽</span></li>
+              <li><span class="price-name">Грибы</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">40 ₽</span></li>
+              <li><span class="price-name">Картофель фри</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">50 ₽</span></li>
+            </ul>
+          </article>
+
+          <article class="card addons-card reveal">
+            <h3 class="card-title">Прочее</h3>
+            <p class="card-subtitle">Картофель</p>
+            <ul class="price-list price-list--light">
+              <li><span class="price-name">Картофель фри</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">150 ₽</span></li>
+              <li><span class="price-name">Картошка с мясом</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">170 ₽</span></li>
+            </ul>
+            <p class="card-subtitle">Напитки</p>
+            <ul class="price-list price-list--light">
+              <li><span class="price-name">Американо</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">100 ₽</span></li>
+              <li><span class="price-name">Капучино</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">180 ₽</span></li>
+              <li><span class="price-name">Латте</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">150 ₽</span></li>
+              <li><span class="price-name">Чай</span><span class="price-dots" aria-hidden="true"></span><span class="price-val">50 ₽</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--grill" id="grill" aria-labelledby="grill-title">
+      <div class="container grill-grid">
+        <div class="grill-copy reveal">
+          <div class="section-head section-head--left">
+            <p class="section-num">03</p>
+            <h2 id="grill-title">Готовим на гриле</h2>
+          </div>
+          <p class="lead">Мясо и овощи — на гриле, собираем при вас. Поэтому быстро и горячо.</p>
+          <ul class="ticks">
+            <li>Горячий гриль</li>
+            <li>Собираем под заказ</li>
+            <li>Удобно забрать с собой</li>
+          </ul>
+          <a class="btn btn-primary" href="#preorder">Заказать с гриля</a>
+        </div>
+
+        <div class="video-box reveal">
+          <video class="grill-video" autoplay muted loop playsinline preload="metadata" poster="assets/grill-poster.jpg" tabindex="-1" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" aria-label="Приготовление шаурмы на гриле">
+            <source src="assets/grill.webm" type="video/webm">
+          </video>
+          <p class="video-caption">Гриль. Без звука, зациклено.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--why" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">04</p>
+          <h2 id="why-title">Почему мы</h2>
+          <p class="section-note">коротко о главном</p>
+        </div>
+
+        <div class="why-grid">
+          <article class="card why-card reveal">
+            <span class="why-num" aria-hidden="true">01</span>
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M24 6c8 8 10 14 10 20a10 10 0 0 1-20 0c0-6 2-12 10-20Z"/><path d="M24 22v16"/><path d="M24 30l6-4"/><path d="M24 34l-6-4"/></svg>
+            </span>
+            <h3>Свежие продукты</h3>
+            <p>Овощи, зелень и мясо — основа каждой шаурмы.</p>
+          </article>
+
+          <article class="card why-card reveal">
+            <span class="why-num" aria-hidden="true">02</span>
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M8 38h32"/><path d="M12 38V26h24v12"/><path d="M16 26V14h16v12"/><path d="M22 14V8h4v6"/><path d="M18 20h12"/></svg>
+            </span>
+            <h3>Гриль</h3>
+            <p>Готовим на гриле — так вкуснее и быстрее.</p>
+          </article>
+
+          <article class="card why-card reveal">
+            <span class="why-num" aria-hidden="true">03</span>
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M26 4 10 26h12l-2 18 18-24H26l0-16Z"/></svg>
+            </span>
+            <h3>Быстро</h3>
+            <p>Навынос и предзаказ по телефону — без ожидания.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--check" id="check" aria-labelledby="check-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">05</p>
+          <h2 id="check-title">Средний чек и условия</h2>
+        </div>
+
+        <div class="check-grid reveal">
+          <div class="check-badge">
+            <span class="check-badge-num">250–500 ₽</span>
+            <span class="check-badge-label">средний чек на человека</span>
+          </div>
+          <ul class="check-facts">
+            <li><strong>До 3 мест</strong><span>формат — навынос и самовывоз</span></li>
+            <li><strong>Предзаказ по телефону</strong><span>8 901 610 0386</span></li>
+            <li><strong>Ориентир чека — 550 ₽</strong><span>по данным 2ГИС</span></li>
+          </ul>
+        </div>
+        <p class="disclaimer">Информация о компании может быть неактуальна — уточняйте по телефону.</p>
+      </div>
+    </section>
+
+    <section class="section section--branches" id="branches" aria-labelledby="branches-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">06</p>
+          <h2 id="branches-title">Филиалы</h2>
+          <p class="section-note">3 точки</p>
+        </div>
+
+        <div class="branches-grid">
+          
+          <article class="branch-card reveal">
+            <figure class="photo-frame photo-frame--branch">
+              <img src="assets/facade.jpg" alt="Деревянный павильон «Шаурмишка» — фасад филиала" width="960" height="660" loading="lazy" decoding="async">
+            </figure>
+            <div class="branch-body">
+              <h3>Филиал 1</h3>
+              <address>Томск, пос. Зональная Станция, ул. 40 лет Победы, 3д</address>
+              <p class="branch-hours">Ежедневно 11:00–21:00</p>
+              <a class="btn btn-outline btn-sm" href="https://yandex.ru/maps/?text=%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%2C%20%D0%BF%D0%BE%D1%81.%20%D0%97%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2040%20%D0%BB%D0%B5%D1%82%20%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B%2C%203%D0%B4" target="_blank" rel="noopener noreferrer">Маршрут</a>
+            </div>
+          </article>
+
+          <article class="branch-card reveal">
+            <figure class="photo-frame photo-frame--branch">
+              <img src="assets/branch-krasnoarmeyskaya.jpg" alt="Филиал на улице Красноармейской, 152 — ночная вывеска «ТаниВани»" width="960" height="662" loading="lazy" decoding="async">
+            </figure>
+            <div class="branch-body">
+              <h3>Филиал 2</h3>
+              <address>Томск, ул. Красноармейская, 152</address>
+              <p class="branch-hours">Ежедневно 11:00–20:00</p>
+              <a class="btn btn-outline btn-sm" href="https://yandex.ru/maps/?text=%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B0%D1%80%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%2C%20152" target="_blank" rel="noopener noreferrer">Маршрут</a>
+            </div>
+          </article>
+
+          <article class="branch-card reveal">
+            <figure class="photo-frame photo-frame--branch">
+              <img src="assets/branch-tikhaya.jpg" alt="Филиал «Шаурмишка» на улице Тихой, 107 — вывеска и вход" width="960" height="672" loading="lazy" decoding="async">
+            </figure>
+            <div class="branch-body">
+              <h3>Филиал 3</h3>
+              <address>Томск, ул. Тихая, 107</address>
+              <p class="branch-soon">Откроется в марте</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="map-box reveal">
+          <iframe class="map-frame" src="https://yandex.ru/map-widget/v1/?text=%D0%A8%D0%B0%D1%83%D1%80%D0%BC%D0%B8%D1%88%D0%BA%D0%B0%20%D0%A2%D0%B0%D0%BD%D0%B8%D0%92%D0%B0%D0%BD%D0%B8%2C%20%D0%A2%D0%BE%D0%BC%D1%81%D0%BA&z=12" title="Карта филиалов Шаурмишка ТаниВани в Томске" loading="lazy"></iframe>
+          <p class="map-note">Филиалы на карте Томска: <a href="https://yandex.ru/maps/?text=%D0%A8%D0%B0%D1%83%D1%80%D0%BC%D0%B8%D1%88%D0%BA%D0%B0%20%D0%A2%D0%B0%D0%BD%D0%B8%D0%92%D0%B0%D0%BD%D0%B8%2C%20%D0%A2%D0%BE%D0%BC%D1%81%D0%BA" target="_blank" rel="noopener noreferrer">открыть в Яндекс.Картах</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--preorder" id="preorder" aria-labelledby="preorder-title">
+      <div class="container preorder-grid">
+        <div class="preorder-copy reveal">
+          <div class="section-head section-head--left">
+            <p class="section-num">07</p>
+            <h2 id="preorder-title">Предзаказ</h2>
+          </div>
+          <p class="lead">Оставьте заявку — перезвоним для подтверждения. Или сразу звоните:</p>
+          <a class="phone-big" href="tel:+79016100386">8 901 610 0386</a>
+          <a class="btn btn-outline" href="tel:+79016100386">Позвонить</a>
+        </div>
+
+        <form class="order-form card reveal" id="order-form" data-endpoint="" novalidate>
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Сайт</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" autocomplete="name" maxlength="60" required aria-describedby="name-error">
+            <p class="field-error" id="name-error" hidden>Введите имя (минимум 2 символа)</p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" maxlength="18" required aria-describedby="phone-error">
+            <p class="field-error" id="phone-error" hidden>Введите телефон полностью: +7 (900) 000-00-00</p>
+          </div>
+
+          <div class="field">
+            <label for="order">Состав заказа</label>
+            <textarea id="order" name="order" rows="4" maxlength="500" placeholder="Например: Шаурма острая, сыр, без лука" required aria-describedby="order-error"></textarea>
+            <p class="field-error" id="order-error" hidden>Опишите заказ (минимум 3 символа)</p>
+          </div>
+
+          <div class="field field--check">
+            <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+            <label for="consent">Согласен на обработку персональных данных. <a href="privacy.html" target="_blank" rel="noopener">Политика</a></label>
+            <p class="field-error" id="consent-error" hidden>Нужно согласие на обработку данных</p>
+          </div>
+
+          <button class="btn btn-primary btn-block" id="order-submit" type="submit">Отправить предзаказ</button>
+          <!-- TODO: при подключении бэкенда указать URL приёма заявок в data-endpoint у #order-form (POST JSON: name, phone, order, consent) -->
+          <p class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="container">
+      <h2 class="footer-title" id="footer-title">Предзаказ по телефону</h2>
+      <a class="footer-phone" href="tel:+79016100386">8 901 610 0386</a>
+
+      <div class="footer-actions">
+        <a class="btn btn-primary" href="#preorder">Предзаказ</a>
+        <a class="btn btn-outline btn-outline--light" href="#branches">Маршрут</a>
+        <a class="btn btn-outline btn-outline--light" href="#menu">Меню</a>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo-sm.jpg" alt="" width="120" height="89" loading="lazy" decoding="async">
+          <p>Шаурмишка ТаниВани (TANIVANI) в Томске. Шаурма на гриле, фри и кофе с собой.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <p class="footer-heading">Разделы</p>
+          <a href="#menu">Меню</a>
+          <a href="#grill">Гриль</a>
+          <a href="#why">Почему мы</a>
+          <a href="#branches">Филиалы</a>
+          <a href="#preorder">Предзаказ</a>
+        </nav>
+
+        <div class="footer-social">
+          <p class="footer-heading">Соцсети</p>
+          <ul class="social-list">
+            <li><a href="https://vk.com/tanivani" target="_blank" rel="noopener noreferrer" aria-label="VK — ВКонтакте">VK</a></li>
+            <!-- TODO: вставить ссылку на Telegram -->
+            <li><a href="#" data-placeholder="social-tg" aria-label="Telegram">Telegram</a></li>
+            <li><a href="https://wa.me/79016100386" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Шаурмишка ТаниВани (TANIVANI)</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Быстрые действия">
+    <a href="tel:+79016100386">Позвонить</a>
+    <a href="#menu">Меню</a>
+    <a class="mobile-bar-cta" href="#preorder">Предзаказ</a>
+  </div>
+
+  <script src="script.js?v=3" defer></script>
+</body>
+</html>
